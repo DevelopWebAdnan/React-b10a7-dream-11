@@ -1,0 +1,111 @@
+[
+  {
+    "player_id": "P101",
+    "name": "Ryan Harper",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/YDJbkmV/alfred-kenneally-Kw8b-XVwk-SG0-unsplash.jpg",
+    "role": "Batsman",
+    "batting_bowling_type": "Right-hand bat / Right-arm off-break",
+    "bidding_price": 1200000
+  },
+  {
+    "player_id": "P102",
+    "name": "Arjun Malhotra",
+    "country": "India",
+    "image": "https://i.ibb.co.com/qnvYDrQ/sagar-kulkarni-2-Pi3-Tj8o7-II-unsplash.jpg",
+    "role": "All-rounder",
+    "batting_bowling_type": "Left-hand bat / Left-arm orthodox spin",
+    "bidding_price": 900000
+  },
+  {
+    "player_id": "P103",
+    "name": "James Davenport",
+    "country": "England",
+    "image": "https://i.ibb.co.com/1vsxc9b/john-oswald-Ol-Ud-NXv-Xzm-Q-unsplash.jpg",
+    "role": "Bowler",
+    "batting_bowling_type": "Right-hand bat / Right-arm fast",
+    "bidding_price": 1100000
+  },
+  {
+    "player_id": "P104",
+    "name": "Zakir Ahmed",
+    "country": "Pakistan",
+    "image": "https://i.ibb.co.com/QYzHsGz/kern-ramlochan-nu37irdmj5-A-unsplash.jpg",
+    "role": "Wicketkeeper",
+    "batting_bowling_type": "Right-hand bat / N/A",
+    "bidding_price": 750000
+  },
+  {
+    "player_id": "P105",
+    "name": "Lucas van der Berg",
+    "country": "South Africa",
+    "image": "https://i.ibb.co.com/3yQHsx5/john-oswald-Xtv99p-OV4-T8-unsplash.jpg",
+    "role": "Batsman",
+    "batting_bowling_type": "Right-hand bat / Right-arm medium pace",
+    "bidding_price": 1300000
+  },
+  {
+    "player_id": "P106",
+    "name": "Daniel O’Connor",
+    "country": "New Zealand",
+    "image": "https://i.ibb.co.com/ySmcNMk/cfphotosin-photography-Pink-Rg-WLq-X4-unsplash.jpg",
+    "role": "Bowler",
+    "batting_bowling_type": "Left-hand bat / Left-arm fast",
+    "bidding_price": 850000
+  },  
+
+  {
+    "player_id": "P107",
+    "name": "Kyle McGregor",
+    "country": "Scotland",
+    "image": "https://i.ibb.co.com/89GMZnv/village-cricket-co-888-Gfis8-ESI-unsplash.jpg",
+    "role": "All-rounder",
+    "batting_bowling_type": "Right-hand bat / Right-arm medium-fast",
+    "bidding_price": 950000
+  },
+  {
+    "player_id": "P108",
+    "name": "Hassan Al-Farouq",
+    "country": "Bangladesh",
+    "image": "https://i.ibb.co.com/gZ0M14t/cfphotosin-photography-HJbv998de9s-unsplash.jpg",
+    "role": "Bowler",
+    "batting_bowling_type": "Right-hand bat / Left-arm orthodox spin",
+    "bidding_price": 700000
+  },
+  {
+    "player_id": "P109",
+    "name": "Marcus Johnson",
+    "country": "West Indies",
+    "image": "https://i.ibb.co.com/D120K6b/cfphotosin-photography-4hbgc-Qv9-As-unsplash.jpg",
+    "role": "Batsman",
+    "batting_bowling_type": "Left-hand bat / N/A",
+    "bidding_price": 1100000
+  },
+  {
+    "player_id": "P110",
+    "name": "Dinesh Perera",
+    "country": "Sri Lanka",
+    "image": "https://i.ibb.co.com/mDmh9XP/andrew-yu-2-Tv-Mbr-XKal-Q-unsplash.jpg",
+    "role": "Wicketkeeper",
+    "batting_bowling_type": "Right-hand bat / N/A",
+    "bidding_price": 800000
+  },
+  {
+    "player_id": "P111",
+    "name": "Ethan Carter",
+    "country": "Canada",
+    "image": "https://i.ibb.co.com/HHvRhxX/cricketer-field-action.jpg",
+    "role": "Bowler",
+    "batting_bowling_type": "Left-hand bat / Right-arm fast",
+    "bidding_price": 950000
+  },
+  {
+    "player_id": "P112",
+    "name": "Tariq Mahmood",
+    "country": "Afghanistan",
+    "image": "https://i.ibb.co.com/GMqX6Jp/john-oswald-qe-Uq-NI76-VIQ-unsplash.jpg",
+    "role": "All-rounder",
+    "batting_bowling_type": "Right-hand bat / Right-arm leg-spin",
+    "bidding_price": 1150000
+  }
+]

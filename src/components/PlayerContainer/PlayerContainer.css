@@ -1,0 +1,16 @@
+.active{
+    background-color: #E7FE29;
+    font-weight: 700;
+}
+
+.btn-available{
+    padding: 14px 20px;
+    border-radius: 12px 0 0 12px;
+    border: 1px solid lightgray;
+}
+
+.btn-selected{
+    padding: 14px 20px;
+    border-radius: 0 12px 12px 0;
+    border: 1px solid lightgray;
+}
